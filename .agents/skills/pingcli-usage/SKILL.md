@@ -983,6 +983,7 @@ For example, `pingcli config get` → `references/cmd-pingcli-config-get.md`
       - [`pingcli config profiles list`](references/cmd-pingcli-config-profiles-list.md) — List all custom configuration profiles.
       - [`pingcli config profiles show`](references/cmd-pingcli-config-profiles-show.md) — View the stored configuration of a custom configuration profile.
       - [`pingcli config profiles use`](references/cmd-pingcli-config-profiles-use.md) — Activate and set a custom configuration profile as the in-use profile.
+    - [`pingcli config reset`](references/cmd-pingcli-config-reset.md) — Replace the configuration file with a fresh default.
     - [`pingcli config set`](references/cmd-pingcli-config-set.md) — Set stored configuration settings for the CLI.
     - [`pingcli config unset`](references/cmd-pingcli-config-unset.md) — Unset stored configuration settings for the CLI.
   - [`pingcli credentials`](references/cmd-pingcli-credentials.md) — Administration tools for the PingOne Credentials universal service.

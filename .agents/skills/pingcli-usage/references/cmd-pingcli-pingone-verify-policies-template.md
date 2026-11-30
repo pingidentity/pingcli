@@ -6,12 +6,8 @@ Generate a verify policy JSON template
 Generate a JSON skeleton template for verify policy create or replace bodies.
 
 The template includes all optional nested configuration blocks: governmentId,
-facialComparison, liveness, email, phone, transaction, and voice. Remove the
+facialComparison, liveness, email, phone, and transaction. Remove the
 blocks you do not need before passing the body to create or replace.
-
-Note: the "voice" field is deprecated in the PingOne Verify API. Remove it from
-your --from-file bodies unless you have an explicit requirement for voice
-verification. The template includes it for completeness.
 
 Server-set read-only fields (id, createdAt, updatedAt, environment, _links) are
 excluded from the template. User-settable optional fields (description, default,
