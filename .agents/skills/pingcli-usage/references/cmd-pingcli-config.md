@@ -48,6 +48,7 @@ pingcli config
 | `pingcli config get` | Read stored configuration settings for the CLI. | [`cmd-pingcli-config-get.md`](cmd-pingcli-config-get.md) |
 | `pingcli config list-keys` | List all configuration keys. | [`cmd-pingcli-config-list-keys.md`](cmd-pingcli-config-list-keys.md) |
 | `pingcli config profiles` | Manage the configuration profiles. | [`cmd-pingcli-config-profiles.md`](cmd-pingcli-config-profiles.md) |
+| `pingcli config reset` | Replace the configuration file with a fresh default. | [`cmd-pingcli-config-reset.md`](cmd-pingcli-config-reset.md) |
 | `pingcli config set` | Set stored configuration settings for the CLI. | [`cmd-pingcli-config-set.md`](cmd-pingcli-config-set.md) |
 | `pingcli config unset` | Unset stored configuration settings for the CLI. | [`cmd-pingcli-config-unset.md`](cmd-pingcli-config-unset.md) |
 

@@ -25,6 +25,7 @@ pingcli pingone licenses names apply [flags]
 |------|---------|-------------|
 | `-h, --help` | `` | help for apply |
 | `-f, --from-file string` | `` | Path to a JSON file containing the request body, or "-" to read from stdin. |
+| `-l, --license-id string` | `` | The license ID |
 | `-o, --organization-id string` | `` | The PingOne organization ID |
 
 
